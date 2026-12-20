@@ -2,7 +2,7 @@
 from pathlib import Path
 
 
-blocksAvailable = ["abcde", "fghij", "klmno", "pqrst", "uvwxy", "z", "abcde", "fghij", "klmno", "pqrst", "paxton", "quandale"]
+blocksAvailable = ["PTXZQ", "SPBKF", "WZCKR", "OLIJX", "ZBXGF", "ACKEN", "LDKWF", "UMHEA", "YGVQR", "PYLSJ", "IDPCB", "QJ", "FJ$QV", "HGFOX", "AXDMZ", "SATBH", "SOYHW", "URIWO", "CMDUV", "TCNHD", "NSELY", "OTEGA", "ITNCO", "TEARB", "AMIGS", "MPRIN", "RLSDU", "OECDF", "FVSIP", "NEARH"]
 
 
 
