@@ -18,10 +18,12 @@ with open(Path(__file__).resolve().parent / "words.txt", "r", encoding="utf-8") 
 
         phrase = line.strip() # turn line into just a list of letters
         phrase = phrase.replace(" ", "")
-        possibleLetters = [[] for x in range(len(phrase))]       
         
         print()
         print(phrase + ":")
+        
+        phrase = phrase.upper()
+        possibleLetters = [[] for x in range(len(phrase))]      
         
         for char in range(len(phrase)): # map blocks to letters
             for block in range(len(blocksAvailable)):
